@@ -9,6 +9,6 @@
   <namespace>AdminOnlyTagCreation</namespace>
   <category>files</category>
   <dependencies>
-    <nextcloud min-version="33" max-version="33"/>
+    <nextcloud min-version="32" max-version="33"/>
   </dependencies>
 </info>
